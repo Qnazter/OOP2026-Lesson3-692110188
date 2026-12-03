@@ -14,5 +14,8 @@ public class Main {
         //       Bag low stock: true
         //       Bag 20% off: 200.00 THB
         //       Cheaper: Pen
+        Product p1 = new Product("P001", "Notebook", 59.5, 20, "Stationery");
+        Product p2 = new Product("P002", "Pen", 15.0);
+        Product p3 = new Product("P003", "Bag", 250.0, 3, "Bags");
     }
 }
